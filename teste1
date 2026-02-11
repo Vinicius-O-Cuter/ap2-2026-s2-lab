@@ -1,0 +1,13 @@
+/* 
+  primeiro teste com C
+  AP2
+*/
+
+#include <stdio.h>
+int main() 
+{
+  //imprime algumas mensagens na tela
+  printf("TESTE");
+  return 0;
+
+}
